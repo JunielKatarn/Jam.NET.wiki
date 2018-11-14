@@ -1,4 +1,4 @@
 # Index
 
 ## User Manual
-- [Installation](UserManual/Installation)
+- [Installation](Installation.md)
