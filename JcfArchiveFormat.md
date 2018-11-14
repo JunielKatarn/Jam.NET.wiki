@@ -32,10 +32,12 @@ E60AE659-D23C-4410-9B48-D9807DC04E53.jcf/
 For each GUID-prefixed file, such GUID relates it to a particular track (instrument or band).
 
 ## Audio Track `{GUID}_jcfx`
-[AIFF-C](https://en.wikipedia.org/wiki/Audio_Interchange_File_Format) encoded losless audio track.
+[AIFF-C](https://en.wikipedia.org/wiki/Audio_Interchange_File_Format) encoded lossless audio track.
 
 ## Score Images `{GUID}_jcfn_{digit}{digit}`
-PNG image files 
+PNG image files representing the score (`jcfn`) or tablature (`jcft`) transcriptions for the instrument part.
+The files are meant to be displayed as a single continuous score.
+Each image's dimensions are `724 × 1024`.
 
 ## ANLX File `{GUID}_anlx`
 Who knows?
