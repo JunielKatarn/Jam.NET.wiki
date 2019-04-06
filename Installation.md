@@ -6,14 +6,12 @@ https://www.microsoft.com/en-us/p/unjammit/9mzjmjzmdd8q<br/>
 *No account / sign-in needed.*
 
 ## iOS
-Awaiting final approval from Apple.
-
+Awaiting final approval from Apple.<br/>
 *Meanwhile, you can install the latest [Beta](https://testflight.apple.com/join/JhkcU0LC).*
 
 ## macOS
 Available in the Mac App Store.<br/>
-https://itunes.apple.com/us/app/unjammit/id1456515707
-
+https://itunes.apple.com/us/app/unjammit/id1456515707<br/>
 *Does require an Apple ID sign-in (all apps in this store do).*<br/>
 *If this is a concern, you can download the latest [Beta](http://unjammit.com/download/Unjammit-beta-0.1.2.dmg).*
 
@@ -62,5 +60,4 @@ Meant for developer internal testing.
 http://unjammit.com/clickonce/Jam.NET.application<br/>
 We keep a build of the original Jam.NET app by [Maxton](https://github.com/maxton).
 As of April 2019, it is more feature rich and stable than Unjammit, but only available as a Windows Desktop application.
-
 *Distributed as a ClickOnce installer.*
